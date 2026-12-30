@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://cdn.modrinth.com https://textures.minecraft.net; media-src 'self' https://resources.download.minecraft.net; connect-src 'self' https://piston-data.mojang.com https://api.modrinth.com https://cdn.modrinth.com https://api.mcsrvstat.us https://playerdb.co https://textures.minecraft.net; base-uri 'none'; form-action 'none'" />
+    <title>MyLauncher — лаунчер для Minecraft з живим островом</title>
+    <meta name="description" content="Збірки з модами, скіни й плащі, власний сервер для друзів. Замість меню — острів із блоків, на якому все можна чіпати. Для Windows 10 і 11." />
+    <meta name="theme-color" content="#12262b" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="MyLauncher — лаунчер для Minecraft з живим островом" />
+    <meta property="og:description" content="Збірки з модами, скіни й плащі, власний сервер для друзів." />
+    <meta property="og:url" content="https://moderator-bot.github.io/MyLauncher/" />
+    <meta property="og:image" content="https://moderator-bot.github.io/MyLauncher/og.jpg" />
+    <link rel="canonical" href="https://moderator-bot.github.io/MyLauncher/" />
+    <link rel="icon" href="./icon.png" type="image/png" />
+    <script type="module" crossorigin src="./assets/index-Cn2qb-BX.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DfXwB6ml.css">
+  </head>
+  <body>
+    <svg class="sprite" aria-hidden="true">
+      <symbol id="i-sound" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol>
+      <symbol id="i-mute" viewBox="0 0 24 24"><path d="M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z"/><path d="m16.5 14.5 5-5"/><path d="m16.5 9.5 5 5"/></symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m17 8-5-5-5 5"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+      <symbol id="i-dices" viewBox="0 0 24 24"><rect width="12" height="12" x="2" y="10" rx="2" ry="2"/><path d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6"/><path d="M6 18h.01"/><path d="M10 14h.01"/><path d="M15 6h.01"/><path d="M18 9h.01"/></symbol>
+      <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m9 15 2 2 4-4"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-redo" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+    </svg>
+    <a class="skip" href="#get">До завантаження</a>
+    <div class="backdrop" aria-hidden="true"><canvas id="world"></canvas></div>
+    <div class="spot" id="tag" aria-hidden="true"></div>
+
+    <header class="bar">
+      <a class="wordmark" href="#home">MyLauncher</a>
+      <span class="grow"></span>
+      <button class="bar-btn" id="sound" data-sound="" aria-pressed="false"><svg class="i" width="18" height="18" aria-hidden="true"><use href="#i-mute" /></svg><span>Увімкнути звук</span></button>
+      <a class="bar-btn" href="#faq">Питання</a>
+      <a class="btn main bar-get" href="#get">Завантажити</a>
+    </header>
+
+    <main>
+      <section class="place home" id="home" data-shot="home">
+        <div class="hero">
+          <h1>MyLauncher</h1>
+          <p class="lead">Лаунчер для Minecraft, у якому замість меню живий острів. Збірки, скіни й сервер для друзів стоять на ньому окремими місцями.</p>
+          <div class="hero-get">
+            <a class="play" data-get data-sound="" href="https://github.com/moderator-bot/MyLauncher/releases/download/v0.7.1/MyLauncher-Setup-0.7.1.exe" download><i></i><b>Завантажити</b></a>
+            <a class="reel" data-trailer data-sound="" href="./trailer.mp4"><span><img src="./trailer-small.webp" width="438" height="246" alt="" /><i></i></span><span><b>Трейлер</b><small>54 секунди</small></span></a>
+            <p class="meta"><span data-need>Windows 10 і 11</span><span>Версія 0.7.1, 115 МБ</span></p>
+          </div>
+          <p class="hint" id="hint">Острів можна крутити й чіпати. Натисни на скриню, портал або персонажа.</p>
+        </div>
+      </section>
+
+      <section class="place" id="packs" data-shot="packs" aria-labelledby="h-packs">
+        <div class="sheet">
+          <h2 id="h-packs">Збірки</h2>
+          <p>Кожна збірка живе окремо: своя версія гри, свої моди, світи й налаштування. Fabric, Quilt, Forge, NeoForge і потрібну Java лаунчер ставить сам.</p>
+          <p>Щоб друг мав те саме, що й ти, надішли йому один файл <code>.mylauncher</code>. Він відкривається подвійним кліком.</p>
+          <div class="tool" id="peek">
+            <h3>Що у файлі збірки?</h3>
+            <p class="note">Кинь сюди <code>.mylauncher</code> або <code>.mrpack</code>. Файл лишиться на твоєму пристрої.</p>
+            <div class="line">
+              <label class="btn"><svg class="i" width="16" height="16" aria-hidden="true"><use href="#i-upload" /></svg>Обрати файл<input type="file" accept=".mylauncher,.mrpack,.zip" /></label>
+              <button class="btn quiet" type="button" data-example>Показати на прикладі</button>
+            </div>
+            <div class="out" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="place right" id="mods" data-shot="mods" aria-labelledby="h-mods">
+        <div class="sheet">
+          <h2 id="h-mods">Бібліотека</h2>
+          <p>Моди, ресурспаки, шейдери й готові збірки з Modrinth. Якщо моду потрібен інший мод, лаунчер додасть і його.</p>
+          <div class="tool" id="mix">
+            <h3>Підбери моди, які працюють разом</h3>
+            <p class="note">Сайт знайде версію гри, на якій працюють усі, і зробить збірку для лаунчера.</p>
+            <div class="segment" role="radiogroup" aria-label="Завантажувач модів">
+              <button type="button" role="radio" data-loader="fabric" aria-checked="true">Fabric</button><button type="button" role="radio" data-loader="neoforge" aria-checked="false">NeoForge</button><button type="button" role="radio" data-loader="forge" aria-checked="false">Forge</button><button type="button" role="radio" data-loader="quilt" aria-checked="false">Quilt</button>
+            </div>
+            <div class="picked"></div>
+            <div class="find">
+              <label class="search"><svg class="i" width="16" height="16" aria-hidden="true"><use href="#i-search" /></svg><input type="search" placeholder="Назва мода, наприклад Sodium" aria-label="Пошук модів" autocomplete="off" spellcheck="false" /></label>
+              <ul class="hits" aria-label="Знайдені моди"><li class="blank"></li><li class="blank"></li><li class="blank"></li><li class="blank"></li><li class="blank"></li></ul>
+            </div>
+            <div class="out" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="place" id="look" data-shot="look" aria-labelledby="h-look">
+        <div class="sheet">
+          <h2 id="h-look">Гардероб</h2>
+          <p>Власні скіни й плащі. Плащ можна намалювати по пікселях або зробити з картинки. Їх видно у твоїх світах і на серверах, створених у MyLauncher.</p>
+          <div class="tool" id="wear">
+            <h3>Приміряй скін</h3>
+            <form class="line" novalidate>
+              <label class="search grow"><svg class="i" width="16" height="16" aria-hidden="true"><use href="#i-search" /></svg><input name="nick" placeholder="Нік, наприклад jeb_" aria-label="Нік гравця" maxlength="16" autocomplete="off" autocapitalize="off" spellcheck="false" /></label>
+              <button class="btn main">Приміряти</button>
+            </form>
+            <div class="out" aria-live="polite"></div>
+            <div class="line">
+              <label class="btn"><svg class="i" width="16" height="16" aria-hidden="true"><use href="#i-upload" /></svg>Свій файл<input type="file" accept="image/png" /></label>
+              <button class="btn" type="button" data-save><svg class="i" width="16" height="16" aria-hidden="true"><use href="#i-download" /></svg>Зберегти скін</button>
+              <button class="btn quiet" type="button" data-reset>Повернути Стіва</button>
+            </div>
+            <h4>Плащ</h4>
+            <div class="capes" role="radiogroup" aria-label="Плащ"></div>
+            <h4>Поза</h4>
+            <div class="segment poses" role="radiogroup" aria-label="Поза">
+              <button type="button" role="radio" data-pose="idle" aria-checked="true">Стоїть</button><button type="button" role="radio" data-pose="wave" aria-checked="false">Махає</button><button type="button" role="radio" data-pose="walk" aria-checked="false">Іде</button><button type="button" role="radio" data-pose="sit" aria-checked="false">Сидить</button><button type="button" role="radio" data-pose="dance" aria-checked="false">Танцює</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="place" id="servers" data-shot="servers" aria-labelledby="h-servers">
+        <div class="sheet">
+          <h2 id="h-servers">Сервер для друзів</h2>
+          <p>Paper, Fabric, Forge, NeoForge або звичайний, без модів. Працює на твоєму комп'ютері, поки ви граєте.</p>
+          <ol class="steps">
+            <li><b>Створи й запусти</b><span>Лаунчер сам завантажить сервер і відкриє його для друзів.</span></li>
+            <li><b>Надішли код</b><span>Один рядок, який можна кинути в чат.</span></li>
+            <li><b>Друг вставляє код</b><span>Лаунчер ставить йому ту саму версію з тими самими модами й заводить на сервер.</span></li>
+          </ol>
+          <div class="tool" id="ping">
+            <h3>Чи працює сервер?</h3>
+            <form class="line" novalidate>
+              <label class="search grow"><svg class="i" width="16" height="16" aria-hidden="true"><use href="#i-search" /></svg><input name="address" placeholder="Адреса, наприклад mc.hypixel.net" aria-label="Адреса сервера" maxlength="120" autocomplete="off" autocapitalize="off" spellcheck="false" inputmode="url" /></label>
+              <button class="btn main">Перевірити</button>
+            </form>
+            <div class="out" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="place" id="biome" data-shot="settings" aria-labelledby="h-biome">
+        <div class="sheet">
+          <h2 id="h-biome">Твій світ</h2>
+          <p>Біом задає острів, небо, музику й кольори всього лаунчера. Обери свій просто тут: сайт теж зміниться, а в лаунчер світ перейде одним рядком.</p>
+          <div class="tool" id="make">
+            <h3 id="biome-name">Луки</h3>
+            <div class="biomes" role="radiogroup" aria-label="Біом"></div>
+            <h4>Час доби</h4>
+            <div class="segment times" role="radiogroup" aria-label="Час доби">
+              <button type="button" role="radio" data-time="auto">Як у тебе</button><button type="button" role="radio" data-time="dawn">Світанок</button><button type="button" role="radio" data-time="day">День</button><button type="button" role="radio" data-time="dusk">Захід</button><button type="button" role="radio" data-time="night">Ніч</button>
+            </div>
+            <p class="note fixed" hidden>У цьому вимірі небо завжди однакове.</p>
+            <h4>Погода</h4>
+            <div class="segment weathers" role="radiogroup" aria-label="Погода">
+              <button type="button" role="radio" data-weather="biome">Біому</button><button type="button" role="radio" data-weather="none">Ясно</button><button type="button" role="radio" data-weather="rain">Дощ</button><button type="button" role="radio" data-weather="snow">Сніг</button><button type="button" role="radio" data-weather="petals">Пелюстки</button><button type="button" role="radio" data-weather="fireflies">Вогники</button>
+            </div>
+            <div class="line gap">
+              <button class="btn main" type="button" data-dice><svg class="i" width="16" height="16" aria-hidden="true"><use href="#i-dices" /></svg>Новий острів</button>
+              <button class="btn" type="button" data-theme><svg class="i" width="16" height="16" aria-hidden="true"><use href="#i-copy" /></svg>У лаунчер</button>
+              <button class="btn" type="button" data-link><svg class="i" width="16" height="16" aria-hidden="true"><use href="#i-share" /></svg>Поділитися</button>
+            </div>
+            <p class="note">«У лаунчер» копіює світ. Далі в лаунчері: <b>Налаштування → Інтерфейс → Вставити тему</b>.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="deep" id="deep">
+      <div class="dirt" aria-hidden="true"></div>
+      <div class="dark" aria-hidden="true"></div>
+      <div id="ores" aria-hidden="true"></div>
+      <section class="wide" id="inside" aria-labelledby="h-inside">
+        <h2 id="h-inside">Лаунчер зсередини</h2>
+        <div class="shots">
+          <div class="segment" role="tablist" aria-label="Розділи лаунчера"></div>
+          <figure class="window" role="tabpanel"><img src="./shots/home.webp" width="1280" height="800" alt="Головна сторінка лаунчера: острів, назва збірки й кнопка «Грати»" loading="lazy" /></figure>
+        </div>
+      </section>
+
+      <section class="wide" id="get" aria-labelledby="h-get">
+        <h2 id="h-get">Завантаження</h2>
+        <div class="two">
+          <div class="get">
+            <a class="play" data-get data-sound="" href="https://github.com/moderator-bot/MyLauncher/releases/download/v0.7.1/MyLauncher-Setup-0.7.1.exe" download><i></i><b>Завантажити</b></a>
+            <p class="meta"><span>Windows 10 і 11, 64-біт</span><span>Версія 0.7.1, 115 МБ</span></p>
+            <a id="here" href="https://github.com/moderator-bot/MyLauncher/releases/download/v0.7.1/MyLauncher-Setup-0.7.1.exe" download hidden>Завантажити файл на цей пристрій</a>
+            <div class="tool" id="verify">
+              <h3>Перевір свій файл</h3>
+              <p class="note">Файл прийшов від друга? Кинь його сюди, і сторінка порівняє його з оригіналом. Нікуди не надсилається.</p>
+              <label class="btn"><svg class="i" width="16" height="16" aria-hidden="true"><use href="#i-file" /></svg>Обрати файл<input type="file" accept=".exe" /></label>
+              <div class="out" aria-live="polite"></div>
+            </div>
+          </div>
+          <ol class="steps big">
+            <li><b>Відкрий завантажений файл</b><span>Java та решту окремо ставити не треба: лаунчер завантажить усе сам.</span></li>
+            <li><b>Дозволь запуск</b><span>У файлу поки немає цифрового підпису, тому Windows може показати синє вікно. Натисни «Докладніше», а потім «Усе одно запустити».</span></li>
+            <li><b>Обери нік і біом</b><span>Далі створи збірку, і можна грати.</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="wide" id="faq" aria-labelledby="h-faq">
+        <h2 id="h-faq">Питання</h2>
+        <div class="faq">
+          <details><summary>Друг надіслав файл .mylauncher. Що з ним робити?</summary><p>Встанови лаунчер і відкрий файл подвійним кліком. Що лежить усередині, можна подивитися <a href="#packs">просто тут</a>.</p></details>
+          <details><summary>Чи побачать інші мій скін?</summary><p>Так, у твоїх світах і на серверах, створених у MyLauncher зі скінами. На чужих серверах, як-от Hypixel, усі бачать лише те, що встановлено в акаунті Mojang.</p></details>
+          <details><summary>Чи можна грати на серверах, які перевіряють ліцензію?</summary><p>Для них потрібен вхід через Microsoft. У лаунчері він є, але поки просить власний Client ID, тож налаштувати його непросто.</p></details>
+          <details><summary>Що буде з моїми збірками після оновлення?</summary><p>Нічого: збірки, світи, скіни й налаштування лишаться на місці. З версії 0.7.1 лаунчер оновлюється сам, а старішу онови вручну: запусти новий інсталятор поверх неї.</p></details>
+          <details><summary>Чи є версія для Mac, Linux або телефона?</summary><p>Поки що ні, лише для Windows 10 і 11.</p></details>
+          <details><summary>Що сайт дізнається про мене?</summary><p>Він нічого не збирає. Файли, які ти відкриваєш, лишаються на твоєму пристрої. Нік для примірки йде до playerdb.co, адреса сервера до mcsrvstat.us, а пошук модів до Modrinth, бо відповідь знають лише вони. Картинки й звуки гри браузер бере від Mojang.</p></details>
+        </div>
+      </section>
+
+      <section class="wide" id="news" aria-labelledby="h-news">
+        <h2 id="h-news">Що нового</h2>
+        <ul class="log">
+          <li><b>0.7.1</b><p>Лаунчер сам знаходить нові версії й оновлюється. Цю ще треба поставити вручну поверх старої.</p></li>
+          <li><b>0.7.0</b><p>Світи з CurseForge і Planet Minecraft самі стають у збірку. Збірки з Forge і NeoForge знову запускаються, довгі списки версій гортаються, а видалена збірка не займає місця в кошику.</p></li>
+          <li><b>0.6.1</b><p>Світ із цього сайту переноситься в лаунчер, а твої шрифт, назва й кольори лишаються.</p></li>
+          <li><b>0.6.0</b><p>У кожного біому з'явилися мешканці. На луках бджоли, у вишневому гаю кролик, у тайзі сніговий голем, у Незері страйдер, а в пустелі можна копати скарби.</p></li>
+          <li><b>0.5.0</b><p>Острів можна чіпати: скриня, полиця й портал відкривають свої розділи. Вода тепер така, як у грі, і з неї вистрибують рибки.</p></li>
+          <li><b>0.4.0</b><p>Звуки й музика з гри. Фон «Небо» з ґастами. Збірку можна видалити просто зі списку.</p></li>
+        </ul>
+      </section>
+
+      <footer>
+        <p>MyLauncher не є офіційним продуктом Minecraft, не схвалений Mojang чи Microsoft і не пов'язаний з ними.</p>
+        <p lang="en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+      </footer>
+    </div>
+
+    <nav class="hotbar" aria-label="Розділи">
+      <i aria-hidden="true"></i>
+      <a href="#home" data-icon="grass"><img alt="" width="40" height="40" /><span>Острів</span></a>
+      <a href="#packs" data-icon="chest"><img alt="" width="40" height="40" /><span>Збірки</span></a>
+      <a href="#mods" data-icon="bookshelf"><img alt="" width="40" height="40" /><span>Бібліотека</span></a>
+      <a href="#look" data-icon="head"><img alt="" width="40" height="40" /><span>Гардероб</span></a>
+      <a href="#servers" data-icon="portal"><img alt="" width="40" height="40" /><span>Сервери</span></a>
+      <a href="#biome" data-icon="craft"><img alt="" width="40" height="40" /><span>Твій світ</span></a>
+    </nav>
+    <dialog class="film" id="film" aria-label="Трейлер MyLauncher">
+      <div class="film-in">
+        <button class="bar-btn" type="button" data-close data-sound=""><svg class="i" width="18" height="18" aria-hidden="true"><use href="#i-x" /></svg>Закрити</button>
+        <div class="window">
+          <video src="./trailer.mp4" poster="./trailer.webp" width="1280" height="720" controls playsinline preload="none" autofocus></video>
+          <div class="film-end" hidden>
+            <a class="play" data-get data-sound="" href="https://github.com/moderator-bot/MyLauncher/releases/download/v0.7.1/MyLauncher-Setup-0.7.1.exe" download><i></i><b>Завантажити</b></a>
+            <button class="btn" type="button" data-again data-sound=""><svg class="i" width="16" height="16" aria-hidden="true"><use href="#i-redo" /></svg>Подивитися ще раз</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+    <div class="toast" id="toast" role="status"></div>
+  </body>
+</html>
